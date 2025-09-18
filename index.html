@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LZN T-Shirts</title>
+  <link rel="stylesheet" href="style.css">
+  <div class="logo">LZN T-Shirts</div>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+
+    <input type="text" id="searchBar" placeholder="Search for T-shirts...">
+    <div class="header-buttons">
+      <button onclick="toggleLogin()">Login</button>
+      <button onclick="toggleCart()">Cart 🛒 (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Welcome Banner -->
+  <div class="welcome-text">
+    Welcome to LZN T-Shirts – Stylish, Comfortable, Affordable!
+  </div>
+
+  <!-- Product Grid -->
+  <main>
+    <h1 class="section-title">Our Collection</h1>
+    <div id="product-grid" class="product-grid"></div>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleCart()">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <h3>Total: $<span id="cart-total">0</span></h3>
+      <label for="payment">Choose Payment Method:</label>
+      <select id="payment">
+        <option value="paypal">PayPal</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="bank">Bank Transfer</option>
+      </select>
+      <button class="checkout" onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+  
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleLogin()">&times;</span>
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Username"><br><br>
+      <input type="password" id="password" placeholder="Password"><br><br>
+      <button onclick="login()">Login</button>
+    </div>
+  </div>
+
+  <!-- Admin Panel (only for you) -->
+  <div id="adminPanel" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleAdminPanel()">&times;</span>
+      <h2>Add New Product</h2>
+      <input type="text" id="newName" placeholder="Product Name"><br><br>
+      <input type="text" id="newPrice" placeholder="Price"><br><br>
+      <input type="text" id="newImage" placeholder="Image URL"><br><br>
+      <button onclick="addProduct()">Add Product</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LZN T-Shirts | Designed with 💜</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Contact</a></p>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+</html>
+
